@@ -1,0 +1,12 @@
+<routes>
+  <!-- Vehicle type: max speed 30 m/s, comm range encoded in color for reference -->
+  <vType id="car" maxSpeed="30" accel="2.6" decel="4.5" length="5" 
+         minGap="2.5" sigma="0.8"/>
+
+  <!-- Route along the highway -->
+  <route id="r0" edges="highway"/>
+
+  <!-- Spawn 200 vehicles at random times between 0 and 60 seconds -->
+  <flow id="flow0" type="car" route="r0" begin="0" end="60" 
+        number="200" departSpeed="random" departLane="random"/>
+</routes>

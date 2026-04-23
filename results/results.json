@@ -1,0 +1,698 @@
+{
+  "RVFM-CSM": {
+    "by_vehicles": [
+      {
+        "n_vehicles": 100,
+        "stability": 53.143,
+        "delay": 29.724,
+        "throughput": 5604.13
+      },
+      {
+        "n_vehicles": 200,
+        "stability": 55.493,
+        "delay": 29.648,
+        "throughput": 5615.9
+      },
+      {
+        "n_vehicles": 300,
+        "stability": 55.136,
+        "delay": 29.952,
+        "throughput": 5568.819
+      },
+      {
+        "n_vehicles": 400,
+        "stability": 54.914,
+        "delay": 29.724,
+        "throughput": 5604.13
+      },
+      {
+        "n_vehicles": 500,
+        "stability": 55.157,
+        "delay": 29.724,
+        "throughput": 5604.13
+      }
+    ],
+    "by_speed": [
+      {
+        "speed": 5,
+        "stability": 102.636,
+        "delay": 28.429,
+        "throughput": 5804.225
+      },
+      {
+        "speed": 10,
+        "stability": 74.971,
+        "delay": 29.267,
+        "throughput": 5674.752
+      },
+      {
+        "speed": 15,
+        "stability": 55.493,
+        "delay": 29.648,
+        "throughput": 5615.9
+      },
+      {
+        "speed": 20,
+        "stability": 43.521,
+        "delay": 31.171,
+        "throughput": 5380.494
+      },
+      {
+        "speed": 25,
+        "stability": 33.771,
+        "delay": 32.619,
+        "throughput": 5156.859
+      },
+      {
+        "speed": 30,
+        "stability": 29.243,
+        "delay": 33.076,
+        "throughput": 5086.237
+      }
+    ],
+    "by_datasize": [
+      {
+        "data_size": 10,
+        "stability": 55.493,
+        "delay": 14.329,
+        "throughput": 5768.914
+      },
+      {
+        "data_size": 15,
+        "stability": 55.493,
+        "delay": 21.893,
+        "throughput": 5686.522
+      },
+      {
+        "data_size": 20,
+        "stability": 55.493,
+        "delay": 29.648,
+        "throughput": 5615.9
+      },
+      {
+        "data_size": 25,
+        "stability": 55.493,
+        "delay": 39.726,
+        "throughput": 5286.332
+      },
+      {
+        "data_size": 30,
+        "stability": 55.493,
+        "delay": 48.929,
+        "throughput": 5156.859
+      },
+      {
+        "data_size": 35,
+        "stability": 55.493,
+        "delay": 57.75,
+        "throughput": 5098.007
+      },
+      {
+        "data_size": 40,
+        "stability": 55.493,
+        "delay": 67.524,
+        "throughput": 4980.304
+      }
+    ]
+  },
+  "RVFM-GMM": {
+    "by_vehicles": [
+      {
+        "n_vehicles": 100,
+        "stability": 43.764,
+        "delay": 31.248,
+        "throughput": 5368.724
+      },
+      {
+        "n_vehicles": 200,
+        "stability": 38.879,
+        "delay": 32.543,
+        "throughput": 5168.629
+      },
+      {
+        "n_vehicles": 300,
+        "stability": 45.336,
+        "delay": 31.629,
+        "throughput": 5309.873
+      },
+      {
+        "n_vehicles": 400,
+        "stability": 45.829,
+        "delay": 31.095,
+        "throughput": 5392.265
+      },
+      {
+        "n_vehicles": 500,
+        "stability": 39.693,
+        "delay": 32.543,
+        "throughput": 5168.629
+      }
+    ],
+    "by_speed": [
+      {
+        "speed": 5,
+        "stability": 65.279,
+        "delay": 31.248,
+        "throughput": 5368.724
+      },
+      {
+        "speed": 10,
+        "stability": 52.136,
+        "delay": 31.552,
+        "throughput": 5321.643
+      },
+      {
+        "speed": 15,
+        "stability": 38.879,
+        "delay": 32.543,
+        "throughput": 5168.629
+      },
+      {
+        "speed": 20,
+        "stability": 32.9,
+        "delay": 33.533,
+        "throughput": 5015.615
+      },
+      {
+        "speed": 25,
+        "stability": 29.429,
+        "delay": 33.381,
+        "throughput": 5039.156
+      },
+      {
+        "speed": 30,
+        "stability": 26.657,
+        "delay": 33.914,
+        "throughput": 4956.764
+      }
+    ],
+    "by_datasize": [
+      {
+        "data_size": 10,
+        "stability": 38.879,
+        "delay": 15.205,
+        "throughput": 5498.197
+      },
+      {
+        "data_size": 15,
+        "stability": 38.879,
+        "delay": 23.493,
+        "throughput": 5356.954
+      },
+      {
+        "data_size": 20,
+        "stability": 38.879,
+        "delay": 32.543,
+        "throughput": 5168.629
+      },
+      {
+        "data_size": 25,
+        "stability": 38.879,
+        "delay": 42.393,
+        "throughput": 4956.764
+      },
+      {
+        "data_size": 30,
+        "stability": 38.879,
+        "delay": 52.014,
+        "throughput": 4839.061
+      },
+      {
+        "data_size": 35,
+        "stability": 38.879,
+        "delay": 61.35,
+        "throughput": 4780.209
+      },
+      {
+        "data_size": 40,
+        "stability": 38.879,
+        "delay": 70.876,
+        "throughput": 4721.358
+      }
+    ]
+  },
+  "VCTG-CSM": {
+    "by_vehicles": [
+      {
+        "n_vehicles": 100,
+        "stability": 51.436,
+        "delay": 30.333,
+        "throughput": 5509.968
+      },
+      {
+        "n_vehicles": 200,
+        "stability": 53.429,
+        "delay": 30.486,
+        "throughput": 5486.427
+      },
+      {
+        "n_vehicles": 300,
+        "stability": 55.257,
+        "delay": 30.638,
+        "throughput": 5462.886
+      },
+      {
+        "n_vehicles": 400,
+        "stability": 55.221,
+        "delay": 30.181,
+        "throughput": 5533.508
+      },
+      {
+        "n_vehicles": 500,
+        "stability": 55.586,
+        "delay": 30.333,
+        "throughput": 5509.968
+      }
+    ],
+    "by_speed": [
+      {
+        "speed": 5,
+        "stability": 98.907,
+        "delay": 29.19,
+        "throughput": 5686.522
+      },
+      {
+        "speed": 10,
+        "stability": 71.843,
+        "delay": 30.105,
+        "throughput": 5545.278
+      },
+      {
+        "speed": 15,
+        "stability": 53.429,
+        "delay": 30.486,
+        "throughput": 5486.427
+      },
+      {
+        "speed": 20,
+        "stability": 42.557,
+        "delay": 30.79,
+        "throughput": 5439.346
+      },
+      {
+        "speed": 25,
+        "stability": 32.321,
+        "delay": 32.314,
+        "throughput": 5203.94
+      },
+      {
+        "speed": 30,
+        "stability": 28.193,
+        "delay": 32.543,
+        "throughput": 5168.629
+      }
+    ],
+    "by_datasize": [
+      {
+        "data_size": 10,
+        "stability": 53.429,
+        "delay": 14.633,
+        "throughput": 5674.752
+      },
+      {
+        "data_size": 15,
+        "stability": 53.429,
+        "delay": 22.35,
+        "throughput": 5592.36
+      },
+      {
+        "data_size": 20,
+        "stability": 53.429,
+        "delay": 30.486,
+        "throughput": 5486.427
+      },
+      {
+        "data_size": 25,
+        "stability": 53.429,
+        "delay": 39.44,
+        "throughput": 5321.643
+      },
+      {
+        "data_size": 30,
+        "stability": 53.429,
+        "delay": 47.9,
+        "throughput": 5262.791
+      },
+      {
+        "data_size": 35,
+        "stability": 53.429,
+        "delay": 56.95,
+        "throughput": 5168.629
+      },
+      {
+        "data_size": 40,
+        "stability": 53.429,
+        "delay": 66.762,
+        "throughput": 5039.156
+      }
+    ]
+  },
+  "VCTG-GMM": {
+    "by_vehicles": [
+      {
+        "n_vehicles": 100,
+        "stability": 57.079,
+        "delay": 29.648,
+        "throughput": 5615.9
+      },
+      {
+        "n_vehicles": 200,
+        "stability": 55.807,
+        "delay": 30.105,
+        "throughput": 5545.278
+      },
+      {
+        "n_vehicles": 300,
+        "stability": 58.257,
+        "delay": 29.952,
+        "throughput": 5568.819
+      },
+      {
+        "n_vehicles": 400,
+        "stability": 58.0,
+        "delay": 29.876,
+        "throughput": 5580.589
+      },
+      {
+        "n_vehicles": 500,
+        "stability": 55.643,
+        "delay": 30.333,
+        "throughput": 5509.968
+      }
+    ],
+    "by_speed": [
+      {
+        "speed": 5,
+        "stability": 96.407,
+        "delay": 28.81,
+        "throughput": 5745.373
+      },
+      {
+        "speed": 10,
+        "stability": 78.907,
+        "delay": 29.343,
+        "throughput": 5662.981
+      },
+      {
+        "speed": 15,
+        "stability": 55.807,
+        "delay": 30.105,
+        "throughput": 5545.278
+      },
+      {
+        "speed": 20,
+        "stability": 43.943,
+        "delay": 31.248,
+        "throughput": 5368.724
+      },
+      {
+        "speed": 25,
+        "stability": 36.907,
+        "delay": 31.4,
+        "throughput": 5345.183
+      },
+      {
+        "speed": 30,
+        "stability": 32.05,
+        "delay": 32.086,
+        "throughput": 5239.251
+      }
+    ],
+    "by_datasize": [
+      {
+        "data_size": 10,
+        "stability": 55.807,
+        "delay": 14.519,
+        "throughput": 5710.062
+      },
+      {
+        "data_size": 15,
+        "stability": 55.807,
+        "delay": 22.007,
+        "throughput": 5662.981
+      },
+      {
+        "data_size": 20,
+        "stability": 55.807,
+        "delay": 30.105,
+        "throughput": 5545.278
+      },
+      {
+        "data_size": 25,
+        "stability": 55.807,
+        "delay": 39.345,
+        "throughput": 5333.413
+      },
+      {
+        "data_size": 30,
+        "stability": 55.807,
+        "delay": 47.443,
+        "throughput": 5309.873
+      },
+      {
+        "data_size": 35,
+        "stability": 55.807,
+        "delay": 56.283,
+        "throughput": 5227.481
+      },
+      {
+        "data_size": 40,
+        "stability": 55.807,
+        "delay": 66.61,
+        "throughput": 5050.926
+      }
+    ]
+  },
+  "RGB-CSM": {
+    "by_vehicles": [
+      {
+        "n_vehicles": 100,
+        "stability": 56.507,
+        "delay": 29.648,
+        "throughput": 5615.9
+      },
+      {
+        "n_vehicles": 200,
+        "stability": 58.3,
+        "delay": 29.648,
+        "throughput": 5615.9
+      },
+      {
+        "n_vehicles": 300,
+        "stability": 58.279,
+        "delay": 29.952,
+        "throughput": 5568.819
+      },
+      {
+        "n_vehicles": 400,
+        "stability": 57.929,
+        "delay": 29.724,
+        "throughput": 5604.13
+      },
+      {
+        "n_vehicles": 500,
+        "stability": 57.829,
+        "delay": 29.724,
+        "throughput": 5604.13
+      }
+    ],
+    "by_speed": [
+      {
+        "speed": 5,
+        "stability": 109.307,
+        "delay": 28.429,
+        "throughput": 5804.225
+      },
+      {
+        "speed": 10,
+        "stability": 79.736,
+        "delay": 29.267,
+        "throughput": 5674.752
+      },
+      {
+        "speed": 15,
+        "stability": 58.3,
+        "delay": 29.648,
+        "throughput": 5615.9
+      },
+      {
+        "speed": 20,
+        "stability": 45.929,
+        "delay": 30.562,
+        "throughput": 5474.657
+      },
+      {
+        "speed": 25,
+        "stability": 35.664,
+        "delay": 31.248,
+        "throughput": 5368.724
+      },
+      {
+        "speed": 30,
+        "stability": 31.029,
+        "delay": 31.857,
+        "throughput": 5274.562
+      }
+    ],
+    "by_datasize": [
+      {
+        "data_size": 10,
+        "stability": 58.3,
+        "delay": 14.329,
+        "throughput": 5768.914
+      },
+      {
+        "data_size": 15,
+        "stability": 58.3,
+        "delay": 21.893,
+        "throughput": 5686.522
+      },
+      {
+        "data_size": 20,
+        "stability": 58.3,
+        "delay": 29.648,
+        "throughput": 5615.9
+      },
+      {
+        "data_size": 25,
+        "stability": 58.3,
+        "delay": 38.679,
+        "throughput": 5415.805
+      },
+      {
+        "data_size": 30,
+        "stability": 58.3,
+        "delay": 47.214,
+        "throughput": 5333.413
+      },
+      {
+        "data_size": 35,
+        "stability": 58.3,
+        "delay": 55.617,
+        "throughput": 5286.332
+      },
+      {
+        "data_size": 40,
+        "stability": 58.3,
+        "delay": 65.848,
+        "throughput": 5109.778
+      }
+    ]
+  },
+  "RGB-GMM": {
+    "by_vehicles": [
+      {
+        "n_vehicles": 100,
+        "stability": 38.736,
+        "delay": 32.695,
+        "throughput": 5145.088
+      },
+      {
+        "n_vehicles": 200,
+        "stability": 31.157,
+        "delay": 33.914,
+        "throughput": 4956.764
+      },
+      {
+        "n_vehicles": 300,
+        "stability": 35.221,
+        "delay": 33.533,
+        "throughput": 5015.615
+      },
+      {
+        "n_vehicles": 400,
+        "stability": 30.586,
+        "delay": 34.143,
+        "throughput": 4921.453
+      },
+      {
+        "n_vehicles": 500,
+        "stability": 26.171,
+        "delay": 34.981,
+        "throughput": 4791.98
+      }
+    ],
+    "by_speed": [
+      {
+        "speed": 5,
+        "stability": 41.514,
+        "delay": 33.229,
+        "throughput": 5062.696
+      },
+      {
+        "speed": 10,
+        "stability": 41.193,
+        "delay": 33.305,
+        "throughput": 5050.926
+      },
+      {
+        "speed": 15,
+        "stability": 31.157,
+        "delay": 33.914,
+        "throughput": 4956.764
+      },
+      {
+        "speed": 20,
+        "stability": 29.779,
+        "delay": 33.076,
+        "throughput": 5086.237
+      },
+      {
+        "speed": 25,
+        "stability": 24.521,
+        "delay": 33.838,
+        "throughput": 4968.534
+      },
+      {
+        "speed": 30,
+        "stability": 24.321,
+        "delay": 33.686,
+        "throughput": 4992.075
+      }
+    ],
+    "by_datasize": [
+      {
+        "data_size": 10,
+        "stability": 31.157,
+        "delay": 16.195,
+        "throughput": 5192.17
+      },
+      {
+        "data_size": 15,
+        "stability": 31.157,
+        "delay": 24.979,
+        "throughput": 5050.926
+      },
+      {
+        "data_size": 20,
+        "stability": 31.157,
+        "delay": 33.914,
+        "throughput": 4956.764
+      },
+      {
+        "data_size": 25,
+        "stability": 31.157,
+        "delay": 43.25,
+        "throughput": 4850.831
+      },
+      {
+        "data_size": 30,
+        "stability": 31.157,
+        "delay": 52.586,
+        "throughput": 4780.209
+      },
+      {
+        "data_size": 35,
+        "stability": 31.157,
+        "delay": 62.017,
+        "throughput": 4721.358
+      },
+      {
+        "data_size": 40,
+        "stability": 31.157,
+        "delay": 71.638,
+        "throughput": 4662.507
+      }
+    ]
+  }
+}

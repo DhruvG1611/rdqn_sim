@@ -1,0 +1,3 @@
+<edges>
+  <edge id="highway" from="node0" to="node1" numLanes="4" speed="30"/>
+</edges>
